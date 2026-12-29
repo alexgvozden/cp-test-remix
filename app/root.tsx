@@ -31,6 +31,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <title>Trip tips</title>
         <Meta />
         <Links />
+        <script src="https://continuousproduct.com/cp.js" data-key="cpb_yX2oChQI6mTD8Ixd" data-feedback="on" async />
       </head>
       <body>
         {children}
